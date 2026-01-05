@@ -19,7 +19,7 @@ Bu proje, Python ile geliştirilmiş bir masaüstü asistan uygulamasıdır. Kul
 
 1. Projeyi klonlayın:
 ```bash
-git clone https://github.com/basogluemrah1/assistant.git
+git clone https://github.com/basogluemrah/asistan.git
 ```
 
 2. Gerekli paketleri yükleyin:
